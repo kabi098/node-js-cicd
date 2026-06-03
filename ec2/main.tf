@@ -73,7 +73,7 @@ resource "aws_instance" "ec2" {
   }
 
 
-user_data = <<-EOF
+  user_data = <<-EOF
               #!/bin/bash
 
               dnf update -y
@@ -95,5 +95,4 @@ user_data = <<-EOF
               systemctl enable nginx
               systemctl start nginx
               EOF
-
 }
